@@ -1,0 +1,16 @@
+main {
+  padding-top: 2rem; /* altura da barra verde + barra branca */
+  height: 90vh;
+  width: 100%;
+
+  background-image: url("../../assets/image-jardim-oficial.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media screen and (max-width: 730px) {
+  main {
+    background-image: url("../../assets/image_jd_mobile.jpg");
+  }
+}

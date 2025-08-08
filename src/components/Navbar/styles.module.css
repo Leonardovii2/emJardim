@@ -1,0 +1,118 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.topNav {
+  background-color: #8da34e; /* verde sólido */
+  height: 2rem;
+}
+
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 6rem;
+
+  background-color: rgba(255, 255, 255, 0.8); /* branco 80% */
+  backdrop-filter: blur(3px); /* efeito vidro fosco opcional */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo h1 {
+  color: #000000;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+}
+
+.navList ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.navItem {
+  margin: 0 15px;
+}
+
+.navLink {
+  text-decoration: none;
+  font-size: 1.15rem;
+  color: #000000;
+  font-weight: 400;
+}
+
+.mobileMenuIcon {
+  display: none;
+}
+
+.menuButton {
+  display: flex;
+  align-items: center;
+}
+
+.mobileMenu {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.mobileMenu.open {
+  max-height: 300px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media screen and (max-width: 730px) {
+  .navBar {
+    padding: 0.5rem;
+  }
+
+  .navItem {
+    display: none;
+  }
+
+  .mobileMenuIcon {
+    display: block;
+  }
+
+  .mobileMenuIcon button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  .mobileMenu {
+    background-color: rgba(255, 255, 255, 0.8); /* mesmo fundo branco transparente */
+    backdrop-filter: blur(4px);
+  }
+
+  .mobileMenu ul {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 1rem;
+  }
+
+  .mobileMenu .navItem {
+    display: block;
+    padding-top: 1.2rem;
+  }
+}
