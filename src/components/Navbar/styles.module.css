@@ -14,16 +14,15 @@ header {
 
 .topNav {
   background-color: #8da34e; /* verde sólido */
-  height: 2rem;
+  height: 2.5rem;
 }
 
 .navBar {
   display: flex;
   justify-content: space-between;
   padding: 1.5rem 6rem;
-
-  background-color: rgba(255, 255, 255, 0.8); /* branco 80% */
-  backdrop-filter: blur(3px); /* efeito vidro fosco opcional */
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(3px);
 }
 
 .logo {
@@ -33,6 +32,7 @@ header {
 
 .logo h1 {
   color: #000000;
+  font-size: 28px;
 }
 
 .navList {
@@ -82,7 +82,12 @@ header {
 
 @media screen and (max-width: 730px) {
   .navBar {
+    justify-content: space-between;
     padding: 0.5rem;
+  }
+
+  .logo h1 {
+    margin-left: 1rem;
   }
 
   .navItem {
@@ -100,7 +105,12 @@ header {
   }
 
   .mobileMenu {
-    background-color: rgba(255, 255, 255, 0.8); /* mesmo fundo branco transparente */
+    background-color: rgba(
+      255,
+      255,
+      255,
+      0.8
+    ); /* mesmo fundo branco transparente */
     backdrop-filter: blur(4px);
   }
 

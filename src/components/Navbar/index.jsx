@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import styles from "./styles.module.css";
 import { MdMenu, MdClose } from "react-icons/md";
 
@@ -19,24 +20,24 @@ export default function Navbar() {
         <div className={styles.navList}>
           <ul>
             <li className={styles.navItem}>
-              <a className={styles.navLink} href="">
+              <Link className={styles.navLink} to="/">
                 Início
-              </a>
+              </Link>
             </li>
             <li className={styles.navItem}>
-              <a className={styles.navLink} href="">
+              <Link className={styles.navLink} to="/jardim">
                 Jardim
-              </a>
+              </Link>
             </li>
             <li className={styles.navItem}>
-              <a className={styles.navLink} href="">
+              <Link className={styles.navLink} to="/quem-somos">
                 Quem somos?
-              </a>
+              </Link>
             </li>
             <li className={styles.navItem}>
-              <a className={styles.navLink} href="">
+              <Link className={styles.navLink} to="/contato">
                 Contato
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -51,24 +52,28 @@ export default function Navbar() {
       <div className={`${styles.mobileMenu} ${menuOpen ? styles.open : ""}`}>
         <ul>
           <li className={styles.navItem}>
-            <a className={styles.navLink} href="">
+            <Link className={styles.navLink} to="/" onClick={toggleMenu}>
               Início
-            </a>
+            </Link>
           </li>
           <li className={styles.navItem}>
-            <a className={styles.navLink} href="">
+            <Link className={styles.navLink} to="/jardim" onClick={toggleMenu}>
               Jardim
-            </a>
+            </Link>
           </li>
           <li className={styles.navItem}>
-            <a className={styles.navLink} href="">
+            <Link
+              className={styles.navLink}
+              to="/quem-somos"
+              onClick={toggleMenu}
+            >
               Quem somos?
-            </a>
+            </Link>
           </li>
           <li className={styles.navItem}>
-            <a className={styles.navLink} href="">
+            <Link className={styles.navLink} to="/contato" onClick={toggleMenu}>
               Contato
-            </a>
+            </Link>
           </li>
         </ul>
       </div>

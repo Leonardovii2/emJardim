@@ -1,16 +1,39 @@
-main {
-  padding-top: 2rem; /* altura da barra verde + barra branca */
+.hero {
   height: 90vh;
   width: 100%;
-
   background-image: url("../../assets/image-jardim-oficial.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-@media screen and (max-width: 730px) {
-  main {
+.heroContent {
+  text-align: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 2rem 3rem;
+  border-radius: 8px;
+}
+
+.heroContent h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.heroContent p {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
     background-image: url("../../assets/image_jd_mobile.jpg");
+  }
+
+  .heroContent h1 {
+    font-size: 1.7rem;
   }
 }
