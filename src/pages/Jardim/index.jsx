@@ -1,8 +1,12 @@
+import { useState } from "react";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import styles from "./styles.module.css";
 
+import { jardimFotos } from "../../data/jardimFotos";
+
 export default function Jardim() {
+  const [fotoAberta, setFotoAberta] = useState(null);
   return (
     <>
       <Navbar />
@@ -19,9 +23,9 @@ export default function Jardim() {
           <h2>História da Cidade</h2>
           <p>
             Jardim é um município localizado no estado de Mato Grosso do Sul,
-            inserido na região da Serra da Bodoquena. A cidade surgiu a partir do
-            desenvolvimento da pecuária e da agricultura, crescendo ao longo dos
-            anos e se tornando referência regional.
+            inserido na região da Serra da Bodoquena. A cidade surgiu a partir
+            do desenvolvimento da pecuária e da agricultura, crescendo ao longo
+            dos anos e se tornando referência regional.
           </p>
           <p>
             Além de sua importância histórica, Jardim se destaca por suas
@@ -47,17 +51,46 @@ export default function Jardim() {
         </section>
 
         {/* Galeria */}
-        <section className={styles.section}>
+        {/* <section className={styles.section}>
           <h2>Galeria</h2>
           <div className={styles.gallery}>
-            {/* Depois você pode transformar isso em map */}
-            <div className={styles.photo}></div>
-            <div className={styles.photo}></div>
-            <div className={styles.photo}></div>
-            <div className={styles.photo}></div>
+            {jardimFotos.map((foto, index) => (
+              <div key={index} className={styles.photo}>
+                <img src={foto.src} alt={foto.alt} loading="lazy" />
+              </div>
+            ))}
+          </div>
+        </section> */}
+
+        <section className={styles.section}>
+          <h2>Galeria</h2>
+
+          <div className={styles.gallery}>
+            {jardimFotos.map((foto, index) => (
+              <div
+                key={index}
+                className={styles.photo}
+                onClick={() => setFotoAberta(foto)}
+              >
+                <img src={foto.src} alt={foto.alt} loading="lazy" />
+              </div>
+            ))}
           </div>
         </section>
       </main>
+
+      {fotoAberta && (
+        <div className={styles.modal} onClick={() => setFotoAberta(null)}>
+          <img
+            src={fotoAberta.src}
+            alt={fotoAberta.alt}
+            onClick={(e) => e.stopPropagation()}
+          />
+          <button className={styles.close} onClick={() => setFotoAberta(null)}>
+            ✕
+          </button>
+        </div>
+      )}
 
       <Footer />
     </>

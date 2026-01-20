@@ -15,19 +15,19 @@
 
 .bannerTitle {
   position: absolute;
-  bottom: 20px;
+  bottom: 24px;
   left: 40px;
-  color: white;
-  font-size: 40px;
+  color: #fff;
+  font-size: clamp(26px, 4vw, 40px);
   font-weight: 700;
-  text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 
-/* ===== Container 2 colunas ===== */
+/* ===== Container ===== */
 .container {
   display: flex;
   gap: 40px;
-  padding: 40px 15%;
+  padding: 40px clamp(20px, 10vw, 15%);
   align-items: flex-start;
 }
 
@@ -40,57 +40,63 @@
   font-size: 18px;
   color: #333;
   margin-bottom: 25px;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
-/* Imagens / Carrossel simples */
+/* ===== Carrossel ===== */
 .carrossel {
   width: 100%;
-  max-width: 900px; /* largura menor */
-  height: 450px; /* altura menor */
+  max-width: 900px;
+  height: 420px;
   margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .carrossel img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  display: block;
 }
 
 .carrossel .swiper-wrapper {
-  height: 100%; /* garante que os slides respeitem a altura */
+  height: 100%;
 }
 
-.slideImage {
-  width: 100%;
-  height: 100%; /* ocupa toda a altura do slide */
-  object-fit: cover;
-  border-radius: 10px;
-}
-
-/* Coluna direita */
+/* ===== Coluna direita ===== */
 .colRight {
   flex: 1;
   position: sticky;
-  top: 120px;
+  top: 110px;
 }
 
-/* Card do Maps */
+/* ===== Card Maps ===== */
 .cardMaps {
   background: #fff;
   padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.cardMaps iframe {
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.cardMaps ul {
+  padding: 0;
+  margin: 0;
 }
 
 .cardMaps ul li {
   list-style: none;
-  font-size: 17px;
+  font-size: 16px;
   color: #333;
   line-height: 1.6;
+  margin-bottom: 6px;
 }
 
+/* Botão Maps */
 .botaoMaps {
   display: block;
   margin-top: 15px;
@@ -98,29 +104,140 @@
   padding: 12px;
   text-align: center;
   text-decoration: none;
-  color: white;
+  color: #fff;
   font-weight: 600;
-  border-radius: 8px;
-  transition: 0.2s;
+  border-radius: 10px;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .botaoMaps:hover {
   background: #627234;
+  transform: translateY(-2px);
 }
 
 /* ===== Responsivo ===== */
+@media (max-width: 1024px) {
+  .container {
+    padding: 30px 6%;
+    gap: 30px;
+  }
+}
+
 @media (max-width: 900px) {
   .container {
     flex-direction: column;
   }
 
   .colRight {
-    width: 100%;
     position: static;
+    width: 100%;
   }
 
   .carrossel {
+    height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  /* ===== Blindagem geral ===== */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  /* ===== Banner ===== */
+  .banner {
+    width: 100%;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .banner img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .bannerTitle {
+    font-size: 22px;
+    left: 16px;
+    bottom: 12px;
+    max-width: 90%;
+  }
+
+  /* ===== Container ===== */
+  .container {
+    width: 100%;
     max-width: 100%;
-    height: 180px; /* mais compacto no mobile */
+    padding: 20px 10px;
+    flex-direction: column;
+    gap: 24px;
+    overflow-x: hidden;
+  }
+
+  /* ===== Colunas ===== */
+  .colLeft,
+  .colRight {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .colRight {
+    position: static;
+  }
+
+  /* ===== Descrição ===== */
+  .descricao {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  /* ===== Carrossel ===== */
+  .carrossel {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .carrossel .swiper-wrapper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .carrossel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ===== Card Maps ===== */
+  .cardMaps {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .cardMaps iframe {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    display: block;
+  }
+
+  .cardMaps ul li {
+    font-size: 15px;
+  }
+
+  /* ===== Botão ===== */
+  .botaoMaps {
+    padding: 12px;
+    font-size: 15px;
   }
 }
