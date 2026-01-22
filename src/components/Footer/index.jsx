@@ -6,11 +6,8 @@ export default function Footer() {
       <div className={styles.topBar} />
 
       <div className={styles.content}>
-        <p>
-          © {new Date().getFullYear()} Leonardo Viana. Todos os direitos
-          reservados.
-        </p>
-        <p>Jardim – MS, Brasil</p>
+        <p>Todos os direitos reservados.</p>
+        <p>em Jardim - Mato Grosso do SULLL - Brasil</p>
       </div>
     </footer>
   );

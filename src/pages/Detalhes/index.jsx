@@ -78,7 +78,7 @@ export default function Detalhes() {
             <iframe
               src={item.mapsEmbed}
               width="100%"
-              height="300"
+              height="auto"
               style={{ border: 0 }}
               allowFullScreen
               loading="lazy"
