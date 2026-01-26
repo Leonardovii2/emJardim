@@ -43,13 +43,19 @@ Essa escolha buscou criar uma **conexão visual direta entre o site e o ambiente
 
 ## 📄 Funcionalidades
 
-- Página inicial com apresentação da cidade
-- Páginas dedicadas a:
-  - Atrativos turísticos em Jardim
-  - Restaurantes em Jardim
-  - Hospedagens em Jardim
-- Navegação simples e intuitiva
-- Layout responsivo
+- Página inicial com **imagem do letreiro de Jardim**, localizado no centro da cidade, integrada à paisagem local
+- Seção inicial com **atrativos turísticos em Jardim**
+- Seção dedicada a **hospedagens em Jardim**
+- Seção dedicada a **restaurantes da cidade**
+- Página **Jardim**, apresentando:
+  - História da cidade
+  - Imagens que representam o município
+- Página **Quem Somos**, explicando:
+  - A dor identificada no projeto (confusão entre os atrativos de Jardim e Bonito)
+  - A origem da ideia e o propósito do site
+- Página **Contato** com:
+  - Formulário para envio de mensagens e contato com os responsáveis pelo projeto
+- Layout responsivo e navegação intuitiva entre as páginas
 
 ---
 
