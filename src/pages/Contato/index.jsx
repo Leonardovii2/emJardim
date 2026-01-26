@@ -8,15 +8,12 @@ export default function Contato() {
       <Navbar />
 
       <main className={styles.contato}>
-        {/* Hero */}
         <section className={styles.hero}>
           <h1>Contato</h1>
           <p>Fale conosco e tire suas dúvidas sobre o Jardim Turismo</p>
         </section>
 
-        {/* Conteúdo */}
         <section className={styles.section}>
-          {/* Informações */}
           <div className={styles.info}>
             <h2>Informações de contato</h2>
 
@@ -36,7 +33,6 @@ export default function Contato() {
             </p>
           </div>
 
-          {/* Formulário */}
           <form className={styles.form} onSubmit={(e) => e.preventDefault()}>
             <h2>Envie uma mensagem</h2>
 

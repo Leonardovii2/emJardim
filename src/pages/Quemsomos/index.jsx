@@ -8,19 +8,17 @@ export default function QuemSomos() {
       <Navbar />
 
       <main className={styles.quemSomos}>
-        {/* Hero */}
         <section className={styles.hero}>
           <h1>Quem Somos</h1>
           <p>Conheça a iniciativa por trás do em Jardim</p>
         </section>
 
-        {/* Sobre */}
         <section className={styles.section}>
           <h2>Sobre o Projeto</h2>
 
           <p>
-            O <strong>em Jardim</strong> é uma iniciativa digital criada
-            com o objetivo de centralizar, organizar e divulgar os atrativos
+            O <strong>em Jardim</strong> é uma iniciativa digital criada com o
+            objetivo de centralizar, organizar e divulgar os atrativos
             turísticos da cidade de Jardim – MS.
           </p>
 
@@ -37,7 +35,6 @@ export default function QuemSomos() {
           </p>
         </section>
 
-        {/* Por que */}
         <section className={styles.sectionAlt}>
           <h2>Por que o em Jardim?</h2>
 
@@ -48,13 +45,12 @@ export default function QuemSomos() {
           </p>
 
           <p>
-            O Jardim Turismo nasce como um ponto único de referência,
-            facilitando o acesso à informação e contribuindo para o
-            fortalecimento do turismo local.
+            O em Jardim nasce como um ponto único de referência, facilitando o
+            acesso à informação e contribuindo para o fortalecimento do turismo
+            local.
           </p>
         </section>
 
-        {/* O que oferece */}
         <section className={styles.section}>
           <h2>O que você encontra aqui</h2>
 
@@ -66,7 +62,6 @@ export default function QuemSomos() {
           </ul>
         </section>
 
-        {/* Missão, Visão e Valores */}
         <section className={styles.mission}>
           <div>
             <h3>Missão</h3>

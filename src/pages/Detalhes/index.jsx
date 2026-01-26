@@ -40,7 +40,6 @@ export default function Detalhes() {
     <>
       <Navbar />
 
-      {/* Banner */}
       <div className={styles.banner}>
         <img
           src={item.banner}
@@ -52,7 +51,6 @@ export default function Detalhes() {
       </div>
 
       <main className={styles.container}>
-        {/* Esquerda */}
         <div className={styles.colLeft}>
           <p className={styles.descricao}>{item.descricao}</p>
 
@@ -72,7 +70,6 @@ export default function Detalhes() {
           </Swiper>
         </div>
 
-        {/* Direita */}
         <div className={styles.colRight}>
           <div className={styles.cardMaps}>
             <iframe

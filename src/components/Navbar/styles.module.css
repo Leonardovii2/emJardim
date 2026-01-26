@@ -13,7 +13,7 @@ header {
 }
 
 .topNav {
-  background-color: #8da34e; /* verde sólido */
+  background-color: #8da34e;
   height: 2.5rem;
 }
 
@@ -110,7 +110,7 @@ header {
       255,
       255,
       0.8
-    ); /* mesmo fundo branco transparente */
+    );
     backdrop-filter: blur(4px);
   }
 

@@ -12,13 +12,11 @@ export default function Jardim() {
       <Navbar />
 
       <main className={styles.jardim}>
-        {/* Hero */}
         <section className={styles.hero}>
           <h1>Jardim – MS</h1>
           <p>Natureza, história e turismo na Serra da Bodoquena</p>
         </section>
 
-        {/* História */}
         <section className={styles.section}>
           <h2>História da Cidade</h2>
           <p>
@@ -34,7 +32,6 @@ export default function Jardim() {
           </p>
         </section>
 
-        {/* Informações rápidas */}
         <section className={styles.infoGrid}>
           <div>
             <strong>📍 Localização</strong>
@@ -49,18 +46,6 @@ export default function Jardim() {
             <p>Turismo ecológico e cultural</p>
           </div>
         </section>
-
-        {/* Galeria */}
-        {/* <section className={styles.section}>
-          <h2>Galeria</h2>
-          <div className={styles.gallery}>
-            {jardimFotos.map((foto, index) => (
-              <div key={index} className={styles.photo}>
-                <img src={foto.src} alt={foto.alt} loading="lazy" />
-              </div>
-            ))}
-          </div>
-        </section> */}
 
         <section className={styles.section}>
           <h2>Galeria</h2>
