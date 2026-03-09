@@ -3,7 +3,7 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import styles from "./styles.module.css";
 
-import { jardimFotos } from "../../data/jardimFotos";
+import jardimFotos from "../../data/jardim.json";
 
 export default function Jardim() {
   const [fotoAberta, setFotoAberta] = useState(null);

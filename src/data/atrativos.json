@@ -1,0 +1,135 @@
+[
+  {
+    "slug": "lagoa-misteriosa",
+    "nome": "Lagoa Misteriosa",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/lagoa-misteriosa/logo.svg",
+    "banner": "/images/atrativos/lagoa-misteriosa/banner.jpg",
+    "imagens": [
+      "/images/atrativos/lagoa-misteriosa/1.jpg",
+      "/images/atrativos/lagoa-misteriosa/2.jpg",
+      "/images/atrativos/lagoa-misteriosa/3.jpg",
+      "/images/atrativos/lagoa-misteriosa/4.jpg"
+    ],
+    "descricao": "A Lagoa Misteriosa é um dos principais atrativos da região de Jardim-MS, famosa pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.lagoamisteriosa.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "buraco-das-araras",
+    "nome": "Buraco das Araras",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/buraco-das-araras/logo.svg",
+    "banner": "/images/atrativos/buraco-das-araras/banner.jpg",
+    "imagens": [
+      "/images/atrativos/buraco-das-araras/1.jpg",
+      "/images/atrativos/buraco-das-araras/2.jpg",
+      "/images/atrativos/buraco-das-araras/3.jpg",
+      "/images/atrativos/buraco-das-araras/4.jpg"
+    ],
+    "descricao": "O Buraco das Araras é um dos principais atrativos da região de Jardim-MS, famoso pela profundidade impressionante e pela riqueza da vida aquática, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.buracodasararas.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "balneario-eco-park",
+    "nome": "Balneário Eco Park",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/balneario-eco-park/logo.svg",
+    "banner": "/images/atrativos/balneario-eco-park/banner.jpg",
+    "imagens": [
+      "/images/atrativos/balneario-eco-park/1.jpg",
+      "/images/atrativos/balneario-eco-park/2.jpg",
+      "/images/atrativos/balneario-eco-park/3.jpg",
+      "/images/atrativos/balneario-eco-park/4.jpg"
+    ],
+    "descricao": "O Balneário Eco Park é um dos principais atrativos da região de Jardim-MS, famoso pela profundidade impressionante e pela riqueza da vida aquática, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.balnearioecopark.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "cemiterio-dos-herois",
+    "nome": "Cemitério dos Heróis",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/cemiterio-dos-herois/logo.svg",
+    "banner": "/images/atrativos/cemiterio-dos-herois/banner.jpg",
+    "imagens": [
+      "/images/atrativos/cemiterio-dos-herois/1.jpg",
+      "/images/atrativos/cemiterio-dos-herois/2.jpg",
+      "/images/atrativos/cemiterio-dos-herois/3.jpg",
+      "/images/atrativos/cemiterio-dos-herois/4.jpg"
+    ],
+    "descricao": "O Cemitério dos Heróis é um dos principais atrativos da região de Jardim-MS, famoso pela profundidade impressionante e pela riqueza da vida aquática, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.cemiteriodosherois.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "museu-do-exercito",
+    "nome": "Museu do Exército",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/museu-do-exercito/logo.svg",
+    "banner": "/images/atrativos/museu-do-exercito/banner.jpg",
+    "imagens": [
+      "/images/atrativos/museu-do-exercito/1.jpg",
+      "/images/atrativos/museu-do-exercito/2.jpg",
+      "/images/atrativos/museu-do-exercito/3.jpg",
+      "/images/atrativos/museu-do-exercito/4.jpg"
+    ],
+    "descricao": "O Museu do Exército é um dos principais atrativos da região de Jardim-MS, famoso pela profundidade impressionante e pela riqueza da vida aquática, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.museudoexercito.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "balneario-seu-assis",
+    "nome": "Balneário Seu Assis",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/balneario-seu-assis/logo.svg",
+    "banner": "/images/atrativos/balneario-seu-assis/banner.jpg",
+    "imagens": [
+      "/images/atrativos/balneario-seu-assis/1.jpg",
+      "/images/atrativos/balneario-seu-assis/2.jpg",
+      "/images/atrativos/balneario-seu-assis/3.jpg",
+      "/images/atrativos/balneario-seu-assis/4.jpg"
+    ],
+    "descricao": "O Balneário Seu Assis é um dos principais atrativos da região de Jardim-MS, famoso pela profundidade impressionante e pela riqueza da vida aquática, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.balnearioseuassis.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "santuario-rio-do-prata",
+    "nome": "Santuário do Rio do Prata",
+    "tipo": "atrativo",
+    "logo": "/images/atrativos/santuario-rio-do-prata/logo.svg",
+    "banner": "/images/atrativos/santuario-rio-do-prata/banner.jpg",
+    "imagens": [
+      "/images/atrativos/santuario-rio-do-prata/1.jpg",
+      "/images/atrativos/santuario-rio-do-prata/2.jpg",
+      "/images/atrativos/santuario-rio-do-prata/3.jpg",
+      "/images/atrativos/santuario-rio-do-prata/4.jpg"
+    ],
+    "descricao": "O Santuário do Rio do Prata é um dos principais atrativos da região de Jardim-MS, famoso pela profundidade impressionante e pela riqueza da vida aquática, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.santuarioriodoprata.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  }
+]

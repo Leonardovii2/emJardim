@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
-import { atrativos } from "../../data/atrativosData";
-import { hospedagens } from "../../data/hospedagensData";
-import { restaurantes } from "../../data/restaurantesData";
+import atrativos from "../../data/atrativos.json";
+import hospedagens from "../../data/hospedagens.json";
+import restaurantes from "../../data/restaurantes.json";
 
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
@@ -16,20 +16,20 @@ import "swiper/css/pagination";
 import styles from "./styles.module.css";
 
 export default function Detalhes() {
-  const { tipo, id } = useParams();
+  const { tipo, slug } = useParams();
 
   let item = null;
 
   if (tipo === "atrativo") {
-    item = atrativos.find((a) => a.id === id);
+    item = atrativos.find((a) => a.slug === slug);
   }
 
   if (tipo === "hospedagem") {
-    item = hospedagens.find((h) => h.id === id);
+    item = hospedagens.find((h) => h.slug === slug);
   }
 
   if (tipo === "restaurante") {
-    item = restaurantes.find((r) => r.id === id);
+    item = restaurantes.find((r) => r.slug === slug);
   }
 
   if (!item) {

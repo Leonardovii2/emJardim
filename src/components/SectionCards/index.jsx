@@ -2,6 +2,10 @@ import styles from "./styles.module.css";
 import Card from "../Card";
 
 export default function SectionCards({ title, highlight, data }) {
+  if (!data || !Array.isArray(data)) {
+    return null;
+  }
+
   return (
     <section className={styles.section}>
       <div className={styles.container}>
@@ -11,9 +15,9 @@ export default function SectionCards({ title, highlight, data }) {
 
         <div className={styles.cards}>
           {data.length > 0 ? (
-            data.map((item) => <Card key={item.id} item={item} />)
+            data.map((item) => <Card key={item.id || item.slug} item={item} />)
           ) : (
-            <p className={styles.empty}>Nenhum item disponível</p>
+            <p className={styles.empty}>Nenhum item disponível em Jardim</p>
           )}
         </div>
       </div>

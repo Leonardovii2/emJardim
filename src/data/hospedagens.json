@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "hotel-jardim",
+    "nome": "Hotel Jardim",
+    "tipo": "hospedagem",
+    "logo": "/images/hospedagens/hotel-jardim/logo.svg",
+    "banner": "/images/hospedagens/hotel-jardim/banner.jpg",
+    "imagens": [
+      "/images/hospedagens/hotel-jardim/1.jpg",
+      "/images/hospedagens/hotel-jardim/2.jpg",
+      "/images/hospedagens/hotel-jardim/3.jpg",
+      "/images/hospedagens/hotel-jardim/4.jpg"
+    ],
+    "descricao": "O Hotel Jardim é um dos principais atrativos da região de Jardim-MS, famoso pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.hoteljardim.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "estancia-hotel",
+    "nome": "Estância Hotel",
+    "tipo": "hospedagem",
+    "logo": "/images/hospedagens/estancia-hotel/logo.jpg",
+    "banner": "/images/hospedagens/estancia-hotel/banner.jpg",
+    "imagens": [
+      "/images/hospedagens/estancia-hotel/1.jpg",
+      "/images/hospedagens/estancia-hotel/2.jpg",
+      "/images/hospedagens/estancia-hotel/3.jpg",
+      "/images/hospedagens/estancia-hotel/4.jpg"
+    ],
+    "descricao": "A Estância Hotel é um dos principais atrativos da região de Jardim-MS, famosa pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.estanciahotel.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "hotel-tropical",
+    "nome": "Hotel Tropical",
+    "tipo": "hospedagem",
+    "logo": "/images/hospedagens/hotel-tropical/logo.jpg",
+    "banner": "/images/hospedagens/hotel-tropical/banner.jpg",
+    "imagens": [
+      "/images/hospedagens/hotel-tropical/1.jpg",
+      "/images/hospedagens/hotel-tropical/2.jpg",
+      "/images/hospedagens/hotel-tropical/3.jpg",
+      "/images/hospedagens/hotel-tropical/4.jpg"
+    ],
+    "descricao": "O Hotel Tropical é um dos principais atrativos da região de Jardim-MS, famoso pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.hotel-tropical.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "hotel-garden",
+    "nome": "Hotel Garden",
+    "tipo": "hospedagem",
+    "logo": "/images/hospedagens/hotel-garden/logo.jpg",
+    "banner": "/images/hospedagens/hotel-garden/banner.jpg",
+    "imagens": [
+      "/images/hospedagens/hotel-garden/1.jpg",
+      "/images/hospedagens/hotel-garden/2.jpg",
+      "/images/hospedagens/hotel-garden/3.jpg",
+      "/images/hospedagens/hotel-garden/4.jpg"
+    ],
+    "descricao": "O Hotel Garden é um dos principais atrativos da região de Jardim-MS, famoso pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.hotelgarden.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  }
+]

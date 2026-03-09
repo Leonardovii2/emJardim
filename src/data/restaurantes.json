@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "casa-do-peixe",
+    "nome": "Casa do Peixe",
+    "tipo": "restaurante",
+    "logo": "/images/restaurantes/casa-do-peixe/logo.svg",
+    "banner": "/images/restaurantes/casa-do-peixe/banner.jpg",
+    "imagens": [
+      "/images/restaurantes/casa-do-peixe/1.jpg",
+      "/images/restaurantes/casa-do-peixe/2.jpg",
+      "/images/restaurantes/casa-do-peixe/3.jpg",
+      "/images/restaurantes/casa-do-peixe/4.jpg"
+    ],
+    "descricao": "O Casa do Peixe é um dos principais atrativos da região de Jardim-MS, famoso pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.casadopeixe.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "bendito-sabor",
+    "nome": "Bendito Sabor",
+    "tipo": "restaurante",
+    "logo": "/images/restaurantes/bendito-sabor/logo.svg",
+    "banner": "/images/restaurantes/bendito-sabor/banner.jpg",
+    "imagens": [
+      "/images/restaurantes/bendito-sabor/1.jpg",
+      "/images/restaurantes/bendito-sabor/2.jpg",
+      "/images/restaurantes/bendito-sabor/3.jpg",
+      "/images/restaurantes/bendito-sabor/4.jpg"
+    ],
+    "descricao": "O Bendito Sabor é um dos principais atrativos da região de Jardim-MS, famoso pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.benditosabor.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  },
+  {
+    "slug": "o-caipira",
+    "nome": "O Caipira",
+    "tipo": "restaurante",
+    "logo": "/images/restaurantes/o-caipira/logo.svg",
+    "banner": "/images/restaurantes/o-caipira/banner.jpg",
+    "imagens": [
+      "/images/restaurantes/o-caipira/1.jpg",
+      "/images/restaurantes/o-caipira/2.jpg",
+      "/images/restaurantes/o-caipira/3.jpg",
+      "/images/restaurantes/o-caipira/4.jpg"
+    ],
+    "descricao": "O O Caipira é um dos principais atrativos da região de Jardim-MS, famoso pela água cristalina e pela profundidade impressionante, ideal para mergulho e ecoturismo.",
+    "endereco": "Rodovia MS-178, Km 26, Zona Rural — Jardim, MS",
+    "horarioFuncionamento": "Segunda a Domingo — 07:00 às 17:00",
+    "telefone": "(67) 3255-1489",
+    "linkOficial": "https://www.ocaipira.eco.br/",
+    "mapsUrl": "https://maps.app.goo.gl/pFYLRDt8npFcwVDh9"
+  }
+]

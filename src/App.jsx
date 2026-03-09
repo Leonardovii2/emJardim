@@ -14,7 +14,7 @@ function App() {
         <Route path="/jardim" element={<Jardim />} />
         <Route path="/quem-somos" element={<Quemsomos />} />
         <Route path="/contato" element={<Contato />} />
-        <Route path="/detalhes/:tipo/:id" element={<Detalhes />} />
+        <Route path="/detalhes/:tipo/:slug" element={<Detalhes />} />
       </Routes>
     </BrowserRouter>
   );
